@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="forms.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+<body>
+    <div>
+        <section>
+            <h1>HTML FORM</h1>
+         </header>
+        </section>
+        <section class="form">
+             <form action="\action_page.php">
+            <label for="fname">First Name</label><br>
+            <input type="text" id="fname" name="firstname" placeholder="Your Name"><br>
+            <label for="Mname">Middle Name</label><br>
+            <input type="text" id="Mname" name="Middlename" placeholder="Your Name"><br>
+            <label for="Lname">Last Name</label><br>
+            <input type="text" id="Lname" name="Last Name" placeholder="Your Name"><br>
+            <label for="gender">gender</label>
+            <select name="gender" id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select><br>
+            <label for="marital status">marital status</label>
+            <select name="marital status" id="marital status">
+                   <option value="single">single</option>
+                   <option value="married">married</option>
+            </select><br>
+            <label for="country">country</label>
+            <input type="text" id="country" name="country name" placeholder="Enter Your country">
+        </form>
+         <p>if you click the submit button it will take you to a page "/action_page.php"</p>
+        <section class="submit">
+            <input type="submit" value="submit">
+        </section>
+    </div>
+</body>
+</html>

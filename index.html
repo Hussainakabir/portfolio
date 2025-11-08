@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hussaina Kabir Bello — Portfolio</title>
+
+  <!-- Favicon (optional) -->
+  <link rel="icon" type="image/png" href="hkblogo.jpg" />
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="nav-wrapper">
+    <div class="container nav">
+      <div class="brand">
+        <img src="hkblogo.jpg" alt="Hussaina Kabir Bello — logo" class="logo" />
+      </div>
+      
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" aria-label="Toggle theme">🌙</button>
+        <button id="mobileToggle" class="btn-icon mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero container reveal-up">
+      <div class="hero-left">
+        <span class="badge">Welcome to My World</span>
+        <h1 class="hero-title">I'm <span>Hussaina Kabir Bello</span></h1>
+        <p class="hero-sub">
+          A passionate web designer focused on crafting delightful, responsive, and meaningful user experiences.
+        </p>
+
+        <a href="#contact" class="btn primary-btn">Let’s Work Together <span class="arrow">→</span></a>
+      </div>
+
+      <div class="hero-right">
+        <div class="profile-clip">
+          <img src="mypic.jpg" alt="Hussaina Kabir Bello — profile" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about container reveal-up">
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>My Journey</h3>
+          <p>
+            I’m a dedicated web designer with 6 months of experience in building user-friendly and engaging websites.
+            My work focuses on merging creativity and functionality to create seamless online experiences.
+          </p>
+          <p>
+            I’m skilled in HTML, CSS, and JavaScript, and I constantly learn new techniques to improve my craft.
+          </p>
+        </div>
+
+        <div class="skills-cards">
+          <article class="skill-card">
+            <div class="skill-ico">🌐</div>
+            <h4>HTML</h4>
+            <p>Semantic & accessible markup</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-ico">🎨</div>
+            <h4>CSS</h4>
+            <p>Modern responsive design</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-ico">⚡</div>
+            <h4>JavaScript</h4>
+            <p>Dynamic interactivity</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services container reveal-up">
+      <h2 class="section-title">My Services</h2>
+
+      <div class="services-grid">
+        <article class="service-card" data-service="frontend">
+          <div class="service-ico">💻</div>
+          <h3>Frontend Development</h3>
+          <p>Responsive, interactive websites built with precision.</p>
+          <ul class="project-list">
+            <li><a href="tracker.html">
+              <i class="fa-solid fa-chart-line"></i>Expense Tracker</a></li>
+            <li><a href="CV.html">
+              <i class="fa-regular fa-file-lines">
+              </i>CV Sample</a></li>
+            <li><a href="forms.html">
+              <i class="fa-solid fa-pen-to-square"></i>
+            Form</a></li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-service="graphic">
+          <div class="service-ico">🖌</div>
+          <h3>Graphic Design</h3>
+          <p>Clean, creative visuals that strengthen brand identity.</p>
+          <ul class="project-list">
+            <li><a href="raven .jpg">
+             <i class="fa-solid fa-chart-line"></i>
+              Clothing Brand</a></li>
+            <li><a href="tribal.jpg">
+              <i class="fa-regular fa-file-lines"></i>
+              Food Banner</a></li>
+            <li><a href="tribal2.jpg">
+              <i class="fa-solid fa-pen-to-square"></i>
+              Tribal Logo</a></li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-service="uiux">
+          <div class="service-ico">📱</div>
+          <h3>UI/UX Design</h3>
+          <p>User-centered designs combining beauty and usability.</p>
+          <ul class="project-list">
+            <li><a href="cal.html">
+            <i class="fa-solid fa-chart-line"></i>  
+              Calculator</a></li>
+            <li><a href="project.html">
+              <i class="fa-regular fa-file-lines"></i>
+              project sample</a></li>
+            <li><a href="#">
+              <i class="fa-solid fa-pen-to-square"></i>
+              coming soon</a></li>
+          </ul>
+        </article>
+      </div>
+      <p class="services-hint">Click a project to view sample works.</p>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="team container reveal-up">
+      <h2 class="section-title">My Team</h2>
+      <div class="team-grid">
+        <div class="team-member card">
+          <img src="baba.jpg" alt="Baba Kabir Bello — Sponsor" />
+          <h3>Baba Kabir Bello</h3>
+          <p>Sponsor</p>
+        </div>
+        <div class="team-member card">
+          <img src="huse.jpg" alt="Hussaina Usman — Graphic Designer" />
+          <h3>Hussaina Usman</h3>
+          <p>Graphic Designer</p>
+        </div>
+        <div class="team-member card">
+          <img src="jidds.jpg" alt="jidds — Main Designer" />
+          <h3>Hauwa Hud Sufyan</h3>
+          <p>Frontend Developer</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact container reveal-up">
+      <h2 class="section-title">Contact Me</h2>
+
+      <div class="contact-grid">
+        <div class="contact-details card">
+          <h3>Get in Touch</h3>
+          <ul class="project-list">
+          <li><strong>Phone:</strong> <a href="tel:+2348144861983">+234 814 486 1983</a></li>
+          <li><strong>Address:</strong> <a href="#">Rafin Guza</a></li>
+          <li><strong>Email:</strong> <a href="hussaina.k.bello2214@gmail.com">hussaina.k.bello2214@gmail.com</a></li>
+          <li><strong>Instagram:</strong> <a href="https://www.instagram.com/amaamah_kb?utm_source=qr" target="_blank">@amaamah_kb</a></li>
+          </ul>
+          <div class="social-links">
+            <a class="social" href="#" title="Facebook">FB</a>
+            <a class="social" href="#" title="Twitter">TW</a>
+            <a class="social" href="#" title="LinkedIn">IN</a>
+          </div>
+        </div>
+
+        <form class="quick-message card" id="quickForm">
+          <h3>Quick Message</h3>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+
+          <button type="submit" class="btn primary-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL 
+  <div id="serviceModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <h3 id="modalTitle">Samples</h3>
+      <div class="modal-carousel">
+        <button id="prevSample" class="carousel-btn">‹</button>
+        <div class="carousel-image">
+          <img id="carouselImg" src="images/sample1.jpg" alt="sample work" />
+        </div>
+        <button id="nextSample" class="carousel-btn">›</button>
+      </div>
+    </div>
+  </div>-->
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#team" class="mobile-link">Team</a>
+      
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#socials" class="mobile-link">Socials</a>
+    </nav>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Hussaina Kabir Bello. All rights reserved <span class="heart">♥</span></p>
+    </div>
+  </footer>
+
+  <!-- Link JS -->
+  <script src="portfolio.js"></script>
+</body>
+</html>

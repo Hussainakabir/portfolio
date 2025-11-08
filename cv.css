@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    display: flex;
+}
+/* Sidebar styling */
+.left-sidebar {
+    width: 30%;
+    background-color: #35424a;
+    color: #ffffff;
+    height: 100%;
+    padding:30px 20px;
+    text-align: center;
+    min-height: 100vh;
+}
+ .left-sidebar img {
+    border-radius: 30%;
+    width: 150px;
+    height: 150px;
+    margin-bottom: 15px;
+ }
+ .contact-info {
+    margin-top: 20px;
+    text-align: left;
+ }
+    .contact-info h2 {
+        border-bottom: 2px solid #ffffff;
+        padding-bottom: 5px;
+    }
+    .skills, .languages, .hobbies {
+        margin-top: 20px;
+        text-align: left;
+    }
+    /*main content styling*/
+.main-content {
+    margin-left: 0%;
+    padding:20px;
+    width: 70%;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+.main-content h2 {
+    border-bottom: 2px solid #35424a;
+    padding-bottom: 5px;
+    color: #35424a;
+}
+    
